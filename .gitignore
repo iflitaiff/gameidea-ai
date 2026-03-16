@@ -1,0 +1,22 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Variáveis de ambiente e chaves de API
+.env
+.env.local
+
+# Conceitos gerados (arquivos de saída)
+conceito_*.txt
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/

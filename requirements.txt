@@ -1,0 +1,5 @@
+# gameidea-ai — dependências
+# Instale com: pip install -r requirements.txt
+
+google-genai>=1.0.0
+python-dotenv>=1.0.0
